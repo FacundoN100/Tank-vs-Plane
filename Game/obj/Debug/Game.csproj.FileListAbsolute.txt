@@ -1,0 +1,130 @@
+C:\Users\Usuario\Desktop\Base\Game\bin\Debug\Engine.dll
+C:\Users\Usuario\Desktop\Base\Game\bin\Debug\ship.png
+C:\Users\Usuario\Desktop\Base\Game\bin\Debug\Tanque.png
+C:\Users\Usuario\Desktop\Base\Game\bin\Debug\Game.exe.config
+C:\Users\Usuario\Desktop\Base\Game\bin\Debug\Game.exe
+C:\Users\Usuario\Desktop\Base\Game\bin\Debug\Game.pdb
+C:\Users\Usuario\Desktop\Base\Game\obj\Debug\Game.csproj.AssemblyReference.cache
+C:\Users\Usuario\Desktop\Base\Game\obj\Debug\Game.csproj.SuggestedBindingRedirects.cache
+C:\Users\Usuario\Desktop\Base\Game\obj\Debug\Game.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\Base\Game\obj\Debug\Game.exe
+C:\Users\Usuario\Desktop\Base\Game\obj\Debug\Game.pdb
+C:\Users\Usuario\Desktop\Base\Game\bin\Debug\ground.png
+C:\Users\Usuario\Desktop\Base\Game\bin\Debug\AvionVerde.png
+C:\Users\Usuario\Desktop\Base\Game\bin\Debug\Animations\Move\1.png
+C:\Users\Usuario\Desktop\Base\Game\bin\Debug\Animations\Move\10.png
+C:\Users\Usuario\Desktop\Base\Game\bin\Debug\Animations\Move\2.png
+C:\Users\Usuario\Desktop\Base\Game\bin\Debug\Animations\Move\3.png
+C:\Users\Usuario\Desktop\Base\Game\bin\Debug\Animations\Move\4.png
+C:\Users\Usuario\Desktop\Base\Game\bin\Debug\Animations\Move\5.png
+C:\Users\Usuario\Desktop\Base\Game\bin\Debug\Animations\Move\6.png
+C:\Users\Usuario\Desktop\Base\Game\bin\Debug\Animations\Move\7.png
+C:\Users\Usuario\Desktop\Base\Game\bin\Debug\Animations\Move\8.png
+C:\Users\Usuario\Desktop\Base\Game\bin\Debug\Animations\Move\9.png
+C:\Users\Usuario\Desktop\Base\Game\bin\Debug\TanqueBala.png
+C:\Users\Usuario\Desktop\Base\Game\bin\Debug\TanqueCN.png
+C:\Users\Usuario\Desktop\Base\Game\bin\Debug\Animations\IdleBullet\1.png
+C:\Users\Usuario\Desktop\Base\Game\bin\Debug\Animations\IdleEnemy\1.png
+C:\Users\Usuario\Desktop\Base\Game\bin\Debug\Animations\IdleCanon\1.png
+C:\Users\Usuario\Desktop\Base\Game\bin\Debug\Animations\IdleEnemyBullet\1.png
+C:\Users\Usuario\Desktop\Base\Game\bin\Debug\AvionVMisil.png
+C:\Users\Usuario\Desktop\Base\Game\bin\Debug\Screens\LostScreen.jpg
+C:\Users\Usuario\Desktop\Base\Game\bin\Debug\Screens\WinScreen.jpg
+C:\Users\Usuario\Desktop\Base\Game\bin\Debug\Screens\MainMenuScreen.jpg
+C:\Users\danix\Desktop\Base (1)\Base\Game\bin\Debug\Animations\IdleEnemyBullet\1.png
+C:\Users\danix\Desktop\Base (1)\Base\Game\bin\Debug\Animations\IdleCanon\1.png
+C:\Users\danix\Desktop\Base (1)\Base\Game\bin\Debug\Animations\IdleBullet\1.png
+C:\Users\danix\Desktop\Base (1)\Base\Game\bin\Debug\Animations\IdleEnemy\1.png
+C:\Users\danix\Desktop\Base (1)\Base\Game\bin\Debug\Animations\Move\1.png
+C:\Users\danix\Desktop\Base (1)\Base\Game\bin\Debug\Animations\Move\10.png
+C:\Users\danix\Desktop\Base (1)\Base\Game\bin\Debug\Animations\Move\2.png
+C:\Users\danix\Desktop\Base (1)\Base\Game\bin\Debug\Animations\Move\3.png
+C:\Users\danix\Desktop\Base (1)\Base\Game\bin\Debug\Animations\Move\4.png
+C:\Users\danix\Desktop\Base (1)\Base\Game\bin\Debug\Animations\Move\5.png
+C:\Users\danix\Desktop\Base (1)\Base\Game\bin\Debug\Animations\Move\6.png
+C:\Users\danix\Desktop\Base (1)\Base\Game\bin\Debug\Animations\Move\7.png
+C:\Users\danix\Desktop\Base (1)\Base\Game\bin\Debug\Animations\Move\8.png
+C:\Users\danix\Desktop\Base (1)\Base\Game\bin\Debug\Animations\Move\9.png
+C:\Users\danix\Desktop\Base (1)\Base\Game\bin\Debug\AvionVerde.png
+C:\Users\danix\Desktop\Base (1)\Base\Game\bin\Debug\AvionVMisil.png
+C:\Users\danix\Desktop\Base (1)\Base\Game\bin\Debug\Engine.dll
+C:\Users\danix\Desktop\Base (1)\Base\Game\bin\Debug\ground.png
+C:\Users\danix\Desktop\Base (1)\Base\Game\bin\Debug\Screens\MainMenuScreen.jpg
+C:\Users\danix\Desktop\Base (1)\Base\Game\bin\Debug\Screens\LostScreen.jpg
+C:\Users\danix\Desktop\Base (1)\Base\Game\bin\Debug\ship.png
+C:\Users\danix\Desktop\Base (1)\Base\Game\bin\Debug\Tanque.png
+C:\Users\danix\Desktop\Base (1)\Base\Game\bin\Debug\TanqueBala.png
+C:\Users\danix\Desktop\Base (1)\Base\Game\bin\Debug\TanqueCN.png
+C:\Users\danix\Desktop\Base (1)\Base\Game\bin\Debug\Screens\WinScreen.jpg
+C:\Users\danix\Desktop\Base (1)\Base\Game\bin\Debug\Game.exe.config
+C:\Users\danix\Desktop\Base (1)\Base\Game\bin\Debug\Game.exe
+C:\Users\danix\Desktop\Base (1)\Base\Game\bin\Debug\Game.pdb
+C:\Users\danix\Desktop\Base (1)\Base\Game\obj\Debug\Game.csproj.AssemblyReference.cache
+C:\Users\danix\Desktop\Base (1)\Base\Game\obj\Debug\Game.csproj.CoreCompileInputs.cache
+C:\Users\danix\Desktop\Base (1)\Base\Game\obj\Debug\Game.exe
+C:\Users\danix\Desktop\Base (1)\Base\Game\obj\Debug\Game.pdb
+C:\Users\danix\Desktop\COSAS DE DANI\Facultad\2do año\Primer Cuatri\Paradigmas de programacion\Base (1)\Base\Game\bin\Debug\Animations\IdleEnemyBullet\1.png
+C:\Users\danix\Desktop\COSAS DE DANI\Facultad\2do año\Primer Cuatri\Paradigmas de programacion\Base (1)\Base\Game\bin\Debug\Animations\IdleCanon\1.png
+C:\Users\danix\Desktop\COSAS DE DANI\Facultad\2do año\Primer Cuatri\Paradigmas de programacion\Base (1)\Base\Game\bin\Debug\Animations\IdleBullet\1.png
+C:\Users\danix\Desktop\COSAS DE DANI\Facultad\2do año\Primer Cuatri\Paradigmas de programacion\Base (1)\Base\Game\bin\Debug\Animations\IdleEnemy\1.png
+C:\Users\danix\Desktop\COSAS DE DANI\Facultad\2do año\Primer Cuatri\Paradigmas de programacion\Base (1)\Base\Game\bin\Debug\Animations\Move\1.png
+C:\Users\danix\Desktop\COSAS DE DANI\Facultad\2do año\Primer Cuatri\Paradigmas de programacion\Base (1)\Base\Game\bin\Debug\Animations\Move\10.png
+C:\Users\danix\Desktop\COSAS DE DANI\Facultad\2do año\Primer Cuatri\Paradigmas de programacion\Base (1)\Base\Game\bin\Debug\Animations\Move\2.png
+C:\Users\danix\Desktop\COSAS DE DANI\Facultad\2do año\Primer Cuatri\Paradigmas de programacion\Base (1)\Base\Game\bin\Debug\Animations\Move\3.png
+C:\Users\danix\Desktop\COSAS DE DANI\Facultad\2do año\Primer Cuatri\Paradigmas de programacion\Base (1)\Base\Game\bin\Debug\Animations\Move\4.png
+C:\Users\danix\Desktop\COSAS DE DANI\Facultad\2do año\Primer Cuatri\Paradigmas de programacion\Base (1)\Base\Game\bin\Debug\Animations\Move\5.png
+C:\Users\danix\Desktop\COSAS DE DANI\Facultad\2do año\Primer Cuatri\Paradigmas de programacion\Base (1)\Base\Game\bin\Debug\Animations\Move\6.png
+C:\Users\danix\Desktop\COSAS DE DANI\Facultad\2do año\Primer Cuatri\Paradigmas de programacion\Base (1)\Base\Game\bin\Debug\Animations\Move\7.png
+C:\Users\danix\Desktop\COSAS DE DANI\Facultad\2do año\Primer Cuatri\Paradigmas de programacion\Base (1)\Base\Game\bin\Debug\Animations\Move\8.png
+C:\Users\danix\Desktop\COSAS DE DANI\Facultad\2do año\Primer Cuatri\Paradigmas de programacion\Base (1)\Base\Game\bin\Debug\Animations\Move\9.png
+C:\Users\danix\Desktop\COSAS DE DANI\Facultad\2do año\Primer Cuatri\Paradigmas de programacion\Base (1)\Base\Game\bin\Debug\AvionVerde.png
+C:\Users\danix\Desktop\COSAS DE DANI\Facultad\2do año\Primer Cuatri\Paradigmas de programacion\Base (1)\Base\Game\bin\Debug\AvionVMisil.png
+C:\Users\danix\Desktop\COSAS DE DANI\Facultad\2do año\Primer Cuatri\Paradigmas de programacion\Base (1)\Base\Game\bin\Debug\Engine.dll
+C:\Users\danix\Desktop\COSAS DE DANI\Facultad\2do año\Primer Cuatri\Paradigmas de programacion\Base (1)\Base\Game\bin\Debug\ground.png
+C:\Users\danix\Desktop\COSAS DE DANI\Facultad\2do año\Primer Cuatri\Paradigmas de programacion\Base (1)\Base\Game\bin\Debug\Screens\MainMenuScreen.jpg
+C:\Users\danix\Desktop\COSAS DE DANI\Facultad\2do año\Primer Cuatri\Paradigmas de programacion\Base (1)\Base\Game\bin\Debug\Screens\LostScreen.jpg
+C:\Users\danix\Desktop\COSAS DE DANI\Facultad\2do año\Primer Cuatri\Paradigmas de programacion\Base (1)\Base\Game\bin\Debug\ship.png
+C:\Users\danix\Desktop\COSAS DE DANI\Facultad\2do año\Primer Cuatri\Paradigmas de programacion\Base (1)\Base\Game\bin\Debug\Tanque.png
+C:\Users\danix\Desktop\COSAS DE DANI\Facultad\2do año\Primer Cuatri\Paradigmas de programacion\Base (1)\Base\Game\bin\Debug\TanqueBala.png
+C:\Users\danix\Desktop\COSAS DE DANI\Facultad\2do año\Primer Cuatri\Paradigmas de programacion\Base (1)\Base\Game\bin\Debug\TanqueCN.png
+C:\Users\danix\Desktop\COSAS DE DANI\Facultad\2do año\Primer Cuatri\Paradigmas de programacion\Base (1)\Base\Game\bin\Debug\Screens\WinScreen.jpg
+C:\Users\danix\Desktop\COSAS DE DANI\Facultad\2do año\Primer Cuatri\Paradigmas de programacion\Base (1)\Base\Game\bin\Debug\Game.exe.config
+C:\Users\danix\Desktop\COSAS DE DANI\Facultad\2do año\Primer Cuatri\Paradigmas de programacion\Base (1)\Base\Game\bin\Debug\Game.exe
+C:\Users\danix\Desktop\COSAS DE DANI\Facultad\2do año\Primer Cuatri\Paradigmas de programacion\Base (1)\Base\Game\bin\Debug\Game.pdb
+C:\Users\danix\Desktop\COSAS DE DANI\Facultad\2do año\Primer Cuatri\Paradigmas de programacion\Base (1)\Base\Game\obj\Debug\Game.csproj.AssemblyReference.cache
+C:\Users\danix\Desktop\COSAS DE DANI\Facultad\2do año\Primer Cuatri\Paradigmas de programacion\Base (1)\Base\Game\obj\Debug\Game.csproj.CoreCompileInputs.cache
+C:\Users\danix\Desktop\COSAS DE DANI\Facultad\2do año\Primer Cuatri\Paradigmas de programacion\Base (1)\Base\Game\obj\Debug\Game.exe
+C:\Users\danix\Desktop\COSAS DE DANI\Facultad\2do año\Primer Cuatri\Paradigmas de programacion\Base (1)\Base\Game\obj\Debug\Game.pdb
+C:\Users\tomas\OneDrive\Escritorio\tank VS planes\tank VS planes\Base\Game\bin\Debug\Animations\IdleEnemyBullet\1.png
+C:\Users\tomas\OneDrive\Escritorio\tank VS planes\tank VS planes\Base\Game\bin\Debug\Animations\IdleCanon\1.png
+C:\Users\tomas\OneDrive\Escritorio\tank VS planes\tank VS planes\Base\Game\bin\Debug\Animations\IdleBullet\1.png
+C:\Users\tomas\OneDrive\Escritorio\tank VS planes\tank VS planes\Base\Game\bin\Debug\Animations\IdleEnemy\1.png
+C:\Users\tomas\OneDrive\Escritorio\tank VS planes\tank VS planes\Base\Game\bin\Debug\Animations\Move\1.png
+C:\Users\tomas\OneDrive\Escritorio\tank VS planes\tank VS planes\Base\Game\bin\Debug\Animations\Move\10.png
+C:\Users\tomas\OneDrive\Escritorio\tank VS planes\tank VS planes\Base\Game\bin\Debug\Animations\Move\2.png
+C:\Users\tomas\OneDrive\Escritorio\tank VS planes\tank VS planes\Base\Game\bin\Debug\Animations\Move\3.png
+C:\Users\tomas\OneDrive\Escritorio\tank VS planes\tank VS planes\Base\Game\bin\Debug\Animations\Move\4.png
+C:\Users\tomas\OneDrive\Escritorio\tank VS planes\tank VS planes\Base\Game\bin\Debug\Animations\Move\5.png
+C:\Users\tomas\OneDrive\Escritorio\tank VS planes\tank VS planes\Base\Game\bin\Debug\Animations\Move\6.png
+C:\Users\tomas\OneDrive\Escritorio\tank VS planes\tank VS planes\Base\Game\bin\Debug\Animations\Move\7.png
+C:\Users\tomas\OneDrive\Escritorio\tank VS planes\tank VS planes\Base\Game\bin\Debug\Animations\Move\8.png
+C:\Users\tomas\OneDrive\Escritorio\tank VS planes\tank VS planes\Base\Game\bin\Debug\Animations\Move\9.png
+C:\Users\tomas\OneDrive\Escritorio\tank VS planes\tank VS planes\Base\Game\bin\Debug\AvionVerde.png
+C:\Users\tomas\OneDrive\Escritorio\tank VS planes\tank VS planes\Base\Game\bin\Debug\AvionVMisil.png
+C:\Users\tomas\OneDrive\Escritorio\tank VS planes\tank VS planes\Base\Game\bin\Debug\Engine.dll
+C:\Users\tomas\OneDrive\Escritorio\tank VS planes\tank VS planes\Base\Game\bin\Debug\ground.png
+C:\Users\tomas\OneDrive\Escritorio\tank VS planes\tank VS planes\Base\Game\bin\Debug\Screens\MainMenuScreen.jpg
+C:\Users\tomas\OneDrive\Escritorio\tank VS planes\tank VS planes\Base\Game\bin\Debug\Screens\LostScreen.jpg
+C:\Users\tomas\OneDrive\Escritorio\tank VS planes\tank VS planes\Base\Game\bin\Debug\ship.png
+C:\Users\tomas\OneDrive\Escritorio\tank VS planes\tank VS planes\Base\Game\bin\Debug\Tanque.png
+C:\Users\tomas\OneDrive\Escritorio\tank VS planes\tank VS planes\Base\Game\bin\Debug\TanqueBala.png
+C:\Users\tomas\OneDrive\Escritorio\tank VS planes\tank VS planes\Base\Game\bin\Debug\TanqueCN.png
+C:\Users\tomas\OneDrive\Escritorio\tank VS planes\tank VS planes\Base\Game\bin\Debug\Screens\WinScreen.jpg
+C:\Users\tomas\OneDrive\Escritorio\tank VS planes\tank VS planes\Base\Game\bin\Debug\Game.exe.config
+C:\Users\tomas\OneDrive\Escritorio\tank VS planes\tank VS planes\Base\Game\bin\Debug\Game.exe
+C:\Users\tomas\OneDrive\Escritorio\tank VS planes\tank VS planes\Base\Game\bin\Debug\Game.pdb
+C:\Users\tomas\OneDrive\Escritorio\tank VS planes\tank VS planes\Base\Game\obj\Debug\Game.csproj.AssemblyReference.cache
+C:\Users\tomas\OneDrive\Escritorio\tank VS planes\tank VS planes\Base\Game\obj\Debug\Game.exe.config
+C:\Users\tomas\OneDrive\Escritorio\tank VS planes\tank VS planes\Base\Game\obj\Debug\Game.csproj.CoreCompileInputs.cache
+C:\Users\tomas\OneDrive\Escritorio\tank VS planes\tank VS planes\Base\Game\obj\Debug\Game.exe
+C:\Users\tomas\OneDrive\Escritorio\tank VS planes\tank VS planes\Base\Game\obj\Debug\Game.pdb
